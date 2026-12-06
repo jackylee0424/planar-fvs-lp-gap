@@ -12,12 +12,12 @@ counterexample to Albertson-Berman that is edge-critical". The graph is theirs.
 | `G29.embedding.json` | `rotation`: a cyclic order of the neighbours at every vertex (a planar embedding); `drawing`: integer coordinates of a straight-line plane drawing (the same as in the Lean proof) |
 | `SHA256SUMS` | `sha256sum -c SHA256SUMS` checks the three files |
 
-`check.py` (top level) decodes `G29.g6` and checks that it gives the same edge set as
+`../check.py` decodes `G29.g6` and checks that it gives the same edge set as
 `G29.json`, and checks both planarity certificates.
 
-**The `claim` label.** The two verifiers in `verifier-a/` and `verifier-b/` were written for
+**The `claim` label.** The two verifiers in `../verifier-a/` and `../verifier-b/` were written for
 another claim and accept only `"claim": "bkkp-vaf-violation"`. Their recorded outputs
-(`verifier-*/G29.output.json`) were produced by `run_verifiers.py`, which runs them on a copy
+(`../verifier-*/G29.output.json`) were produced by `../run_verifiers.py`, which runs them on a copy
 of `G29.json` with only that field relabelled (sha256 of the copy:
 `5868e441b5ef39d5b8d99667582e1db3152955fc9526ca4c8240b3d8361e5eb3`). Graph and weights are
 identical.

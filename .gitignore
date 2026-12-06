@@ -4,9 +4,9 @@ __pycache__/
 .pytest_cache/
 
 # Lean / Lake build outputs and downloaded packages
-lean/.lake/
-lean/build/
-lean/fails.json
+.lake/
+build/
+fails.json
 
 # editors and OS
 .vscode/

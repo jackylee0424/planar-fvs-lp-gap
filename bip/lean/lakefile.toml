@@ -1,0 +1,13 @@
+name = "GwBip"
+version = "0.1.0"
+defaultTargets = ["GwBip"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.29.1"
+
+[[lean_lib]]
+name = "GwBip"
+# large thread stack for the kernel evaluation of the certificate checks
+moreLeanArgs = ["--tstack=4000000"]

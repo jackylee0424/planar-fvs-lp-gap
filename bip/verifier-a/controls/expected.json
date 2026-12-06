@@ -1,0 +1,495 @@
+{
+ "all_zero_weights": {
+  "args": [],
+  "expected": {
+   "gap": null,
+   "lp_feasible": true,
+   "lp_value": "0",
+   "max_bipartite": "0",
+   "min_odd_cycle_weight": "1",
+   "status": "NOT_VIOLATED",
+   "tau": "0",
+   "total": "0"
+  },
+  "file": "all_zero_weights.json"
+ },
+ "bad_claim": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_claim.json"
+ },
+ "bad_duplicate_key": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_duplicate_key.json"
+ },
+ "bad_edge_range": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_edge_range.json"
+ },
+ "bad_float_weight": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_float_weight.json"
+ },
+ "bad_leading_zero": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_leading_zero.json"
+ },
+ "bad_missing_lp_point": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_missing_lp_point.json"
+ },
+ "bad_n_bool": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_n_bool.json"
+ },
+ "bad_negative_x": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_negative_x.json"
+ },
+ "bad_not_json": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_not_json.json"
+ },
+ "bad_rational_weight": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_rational_weight.json"
+ },
+ "bad_repeated_edge": {
+  "args": [],
+  "expected": {
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "bad_repeated_edge.json"
+ },
+ "bad_self_loop": {
+  "args": [],
+  "expected": {
+   "simple": false,
+   "status": "INVALID"
+  },
+  "file": "bad_self_loop.json"
+ },
+ "bad_unknown_key": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_unknown_key.json"
+ },
+ "bad_weight_count": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_weight_count.json"
+ },
+ "bad_zero_denominator": {
+  "args": [],
+  "expected": {
+   "status": "INVALID"
+  },
+  "file": "bad_zero_denominator.json"
+ },
+ "c5_heavy": {
+  "args": [],
+  "expected": {
+   "gap": "1",
+   "lp_feasible": true,
+   "lp_value": "1",
+   "max_bipartite": "103",
+   "min_odd_cycle_weight": "1",
+   "status": "NOT_VIOLATED",
+   "tau": "1",
+   "total": "104"
+  },
+  "file": "c5_heavy.json"
+ },
+ "c5_plus_k4": {
+  "args": [],
+  "expected": {
+   "gap": "9/7",
+   "lp_feasible": true,
+   "lp_value": "7/3",
+   "max_bipartite": "6",
+   "min_odd_cycle_weight": "1",
+   "status": "NOT_VIOLATED",
+   "tau": "3",
+   "total": "9"
+  },
+  "file": "c5_plus_k4.json"
+ },
+ "c5_unit": {
+  "args": [],
+  "expected": {
+   "gap": "1",
+   "lp_feasible": true,
+   "lp_value": "1",
+   "max_bipartite": "4",
+   "min_odd_cycle_weight": "1",
+   "status": "NOT_VIOLATED",
+   "tau": "1",
+   "total": "5"
+  },
+  "file": "c5_unit.json"
+ },
+ "c5_x_sixth": {
+  "args": [],
+  "expected": {
+   "gap": "6/5",
+   "lp_feasible": false,
+   "lp_value": "5/6",
+   "max_bipartite": "4",
+   "min_odd_cycle_weight": "5/6",
+   "planar": true,
+   "status": "INVALID",
+   "tau": "1",
+   "total": "5"
+  },
+  "file": "c5_x_sixth.json"
+ },
+ "cube_q3_x0": {
+  "args": [],
+  "expected": {
+   "gap": null,
+   "lp_feasible": true,
+   "lp_value": "0",
+   "max_bipartite": "31",
+   "min_odd_cycle_weight": null,
+   "status": "NOT_VIOLATED",
+   "tau": "0",
+   "total": "31"
+  },
+  "file": "cube_q3_x0.json"
+ },
+ "grid3x4_third": {
+  "args": [],
+  "expected": {
+   "gap": "0",
+   "lp_feasible": true,
+   "lp_value": "22",
+   "max_bipartite": "66",
+   "min_odd_cycle_weight": null,
+   "status": "NOT_VIOLATED",
+   "tau": "0",
+   "total": "66"
+  },
+  "file": "grid3x4_third.json"
+ },
+ "k33": {
+  "args": [],
+  "expected": {
+   "gap": null,
+   "lp_feasible": true,
+   "lp_value": "0",
+   "max_bipartite": "6",
+   "min_odd_cycle_weight": null,
+   "planar": false,
+   "status": "INVALID",
+   "tau": "0",
+   "total": "6"
+  },
+  "file": "k33.json"
+ },
+ "k4_gw_third": {
+  "args": [],
+  "expected": {
+   "gap": "3/2",
+   "lp_feasible": true,
+   "lp_value": "4/3",
+   "max_bipartite": "2",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "simple": true,
+   "status": "NOT_VIOLATED",
+   "tau": "2",
+   "total": "4"
+  },
+  "file": "k4_gw_third.json"
+ },
+ "k4_gw_threshold_4_3": {
+  "args": [
+   "--test-threshold",
+   "4/3"
+  ],
+  "expected": {
+   "gap": "3/2",
+   "lp_feasible": true,
+   "lp_value": "4/3",
+   "max_bipartite": "2",
+   "min_odd_cycle_weight": "1",
+   "status": "VIOLATED",
+   "tau": "2",
+   "threshold": "4/3",
+   "total": "4"
+  },
+  "file": "k4_gw_threshold_4_3.json"
+ },
+ "k4_weighted_half": {
+  "args": [],
+  "expected": {
+   "gap": "4/5",
+   "lp_feasible": true,
+   "lp_value": "5/2",
+   "max_bipartite": "3",
+   "min_odd_cycle_weight": "3/2",
+   "status": "NOT_VIOLATED",
+   "tau": "2",
+   "total": "5"
+  },
+  "file": "k4_weighted_half.json"
+ },
+ "k4_x_zero_on_one": {
+  "args": [],
+  "expected": {
+   "gap": "2",
+   "lp_feasible": false,
+   "lp_value": "1",
+   "max_bipartite": "2",
+   "min_odd_cycle_weight": "2/3",
+   "status": "INVALID",
+   "tau": "2",
+   "total": "4"
+  },
+  "file": "k4_x_zero_on_one.json"
+ },
+ "k5": {
+  "args": [],
+  "expected": {
+   "gap": "9/5",
+   "lp_feasible": true,
+   "lp_value": "5/3",
+   "max_bipartite": "2",
+   "min_odd_cycle_weight": "1",
+   "planar": false,
+   "simple": true,
+   "status": "INVALID",
+   "tau": "3",
+   "total": "5"
+  },
+  "file": "k5.json"
+ },
+ "k5_subdivided": {
+  "args": [],
+  "expected": {
+   "gap": "0",
+   "lp_feasible": true,
+   "lp_value": "5",
+   "max_bipartite": "15",
+   "min_odd_cycle_weight": null,
+   "planar": false,
+   "status": "INVALID",
+   "tau": "0",
+   "total": "15"
+  },
+  "file": "k5_subdivided.json"
+ },
+ "random_planar_0_n8": {
+  "args": [],
+  "expected": {
+   "gap": "83/117",
+   "lp_feasible": true,
+   "lp_value": "351/83",
+   "max_bipartite": "5",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "3",
+   "total": "8"
+  },
+  "file": "random_planar_0_n8.json"
+ },
+ "random_planar_1_n10": {
+  "args": [],
+  "expected": {
+   "gap": "36918/144811",
+   "lp_feasible": true,
+   "lp_value": "144811/6153",
+   "max_bipartite": "18",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "6",
+   "total": "24"
+  },
+  "file": "random_planar_1_n10.json"
+ },
+ "random_planar_2_n12": {
+  "args": [],
+  "expected": {
+   "gap": "4725/109903",
+   "lp_feasible": true,
+   "lp_value": "109903/525",
+   "max_bipartite": "238",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "9",
+   "total": "247"
+  },
+  "file": "random_planar_2_n12.json"
+ },
+ "random_planar_3_n14": {
+  "args": [],
+  "expected": {
+   "gap": "595954275/1974161873",
+   "lp_feasible": true,
+   "lp_value": "1974161873/525",
+   "max_bipartite": "5051771",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "1135151",
+   "total": "6186922"
+  },
+  "file": "random_planar_3_n14.json"
+ },
+ "random_planar_4_n16": {
+  "args": [],
+  "expected": {
+   "gap": "2079/11134",
+   "lp_feasible": true,
+   "lp_value": "22268/693",
+   "max_bipartite": "10",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "6",
+   "total": "16"
+  },
+  "file": "random_planar_4_n16.json"
+ },
+ "random_planar_5_n18": {
+  "args": [],
+  "expected": {
+   "gap": "128898/801769",
+   "lp_feasible": true,
+   "lp_value": "801769/9207",
+   "max_bipartite": "33",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "14",
+   "total": "47"
+  },
+  "file": "random_planar_5_n18.json"
+ },
+ "random_planar_6_n18": {
+  "args": [],
+  "expected": {
+   "gap": "16500/250627",
+   "lp_feasible": true,
+   "lp_value": "250627/825",
+   "max_bipartite": "253",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "20",
+   "total": "273"
+  },
+  "file": "random_planar_6_n18.json"
+ },
+ "random_planar_7_n18": {
+  "args": [],
+  "expected": {
+   "gap": "11924443685/45241400311",
+   "lp_feasible": true,
+   "lp_value": "45241400311/3245",
+   "max_bipartite": "7368533",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "3674713",
+   "total": "11043246"
+  },
+  "file": "random_planar_7_n18.json"
+ },
+ "random_planar_8_n17": {
+  "args": [],
+  "expected": {
+   "gap": "46508/167261",
+   "lp_feasible": true,
+   "lp_value": "167261/11627",
+   "max_bipartite": "13",
+   "min_odd_cycle_weight": "1",
+   "planar": true,
+   "status": "NOT_VIOLATED",
+   "tau": "4",
+   "total": "17"
+  },
+  "file": "random_planar_8_n17.json"
+ },
+ "random_planar_9_n15": {
+  "args": [],
+  "expected": {
+   "gap": "123200/589041",
+   "lp_feasible": false,
+   "lp_value": "589041/15400",
+   "max_bipartite": "30",
+   "min_odd_cycle_weight": "9/10",
+   "planar": true,
+   "status": "INVALID",
+   "tau": "8",
+   "total": "38"
+  },
+  "file": "random_planar_9_n15.json"
+ },
+ "single_vertex": {
+  "args": [],
+  "expected": {
+   "gap": null,
+   "lp_feasible": true,
+   "lp_value": "0",
+   "m": 0,
+   "max_bipartite": "7",
+   "min_odd_cycle_weight": null,
+   "status": "NOT_VIOLATED",
+   "tau": "0",
+   "total": "7"
+  },
+  "file": "single_vertex.json"
+ },
+ "wheel5_third": {
+  "args": [],
+  "expected": {
+   "gap": "1",
+   "lp_feasible": true,
+   "lp_value": "2",
+   "max_bipartite": "4",
+   "min_odd_cycle_weight": "1",
+   "status": "NOT_VIOLATED",
+   "tau": "2",
+   "total": "6"
+  },
+  "file": "wheel5_third.json"
+ }
+}

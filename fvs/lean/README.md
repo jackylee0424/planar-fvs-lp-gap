@@ -184,7 +184,8 @@ The two cycle commands and `gen_chunks.py` reproduce the committed `gen/cycles.j
 
 ## Caveats
 
-- Only the undirected FVS part of Conjecture 8 is refuted; the D-FVS and BIP parts are untouched.
+- Only the undirected FVS part of Conjecture 8 is refuted here. The BIP part is refuted separately
+  (`../../bip/lean/`); the D-FVS part is untouched.
 - "Conjecture 8" is the IPCO 1996 numbering; the Combinatorica 1998 version was not read.
 - The trusted base is Lean's kernel, including its GMP-accelerated `Nat` operations used by
   `decide +kernel`; no compiler (`native_decide`) is trusted.
@@ -193,4 +194,4 @@ The two cycle commands and `gen_chunks.py` reproduce the committed `gen/cycles.j
   the refutation does not depend on it.
 - One proof, one author (Claude Opus 5.5). The Lean statement has not been refereed by a second
   model. The facts it proves about `G29` (planar, `τ = 15`) agree with the two independent
-  verifiers and with `check.py` in the top-level directory.
+  verifiers and with `../check.py`.
